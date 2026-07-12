@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "865754870367",
+    "project_id": "rozewail-1cad0",
+    "storage_bucket": "rozewail-1cad0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:865754870367:android:c08d354dbb47ee4332e1ea",
+        "android_client_info": {
+          "package_name": "at.rozewail.rozewailapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEUjlv3UksTDZupU53CCsAXICm9ZEs454"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
